@@ -19,10 +19,12 @@
 | bg_registerQoo10Product.js | registerQoo10Product | 12248-13027 |
 | bg_handleSearchQoo10ProductBySku.js | handleSearchQoo10ProductBySku | 5786-5838 |
 | bg_handleRegisterQoo10OptionImages.js | handleRegisterQoo10OptionImages | 5843-6037 |
+| **bg_utils.js** | Shopee API·토큰·퍼블리시·가격 유틸 (generateSignature, ensureValidToken, addGlobalItem, getJpyPrice 등) | 3393-4377, 4476-4585, 8118-8217, 8995-9288, 11300-11347, 11482-11570 |
+| **bg_qoo10_utils.js** | Qoo10 변환·이미지·배송·카테고리 (convertShopeeOptionsToQoo10, mapShopeeToQoo10Category 등) | 11579-11816, 12104-12162, 12206-12239, 13099-13263 |
 
-**의존성 (동일 파일 또는 별도 모듈로 필요):**  
-`generateSignature`, `generateHMAC`, `getClientSecret`, `getShopInfo`, `getMerchantInfo`, `ensureValidToken`, `ensureValidMerchantToken`, `addGlobalItem`, `initTierVariation`, `getGlobalItemInfo`, `getGlobalModelList`, `getPublishableShop`, `createPublishTask`, `waitForPublishTaskCompletion`, `translateToJapanese`, `convertShopeeOptionsToQoo10`, `uploadImageToQoo10`, `getQoo10ShippingNo`, `mapShopeeToQoo10Category`, `setProductContext`, `getJpyPrice`, `calculateJpyPrice`, `DEFAULT_PARTNER_ID`, `DEFAULT_PARTNER_KEY`, `refreshPromises` (Map).  
-또한 `KEYWORD_TO_QOO10_CATEGORY`, `DEFAULT_QOO10_CATEGORY`, `mapShopeeToQoo10Category` 등 큐텐 카테고리 매핑 데이터.
+**의존성 – 아래 유틸 파일로 제공:**  
+- **bg_utils.js**: `generateSignature`, `generateHMAC`, `getClientSecret`, `getShopInfo`, `getMerchantInfo`, `ensureValidToken`, `ensureValidMerchantToken`, `addGlobalItem`, `initTierVariation`, `getGlobalItemInfo`, `getGlobalModelList`, `getPublishableShop`, `createPublishTask`, `getPublishTaskResult`, `waitForPublishTaskCompletion`, `translateToJapanese`, `setProductContext`, `getJpyPrice`, `calculateJpyPrice`, `currentProductContext`, `syncTokensFromCloud`(스텁), `loadSheetPriceData`(스텁), `showPriceConfirmDialog`(스텁), `DEFAULT_PARTNER_ID`, `DEFAULT_PARTNER_KEY`, `refreshPromises` (Map).  
+- **bg_qoo10_utils.js**: `convertShopeeOptionsToQoo10`, `uploadImageToQoo10`, `getQoo10ShippingNo`, `KEYWORD_TO_QOO10_CATEGORY`, `DEFAULT_QOO10_CATEGORY`, `mapShopeeToQoo10Category`.
 
 ---
 
